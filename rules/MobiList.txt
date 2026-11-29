@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202611280154
-! Last modified: 28 Nov 2026 01:54 UTC
+! Version: 202611290030
+! Last modified: 29 Nov 2026 00:30 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -3956,6 +3956,7 @@ yydstxt*.com/js/html
 ||7s8z7w24u.com^
 ||7sag.com^
 ||7scs.com/public/img/list-
+||7tbs5iz3q6.com^
 ||7thcitycollectables.com^
 ||7tiv.net^
 ||7tshsz6k1.com^
@@ -6985,6 +6986,7 @@ yydstxt*.com/js/html
 ||awcecrod.com^
 ||awebanalysis.com^
 ||aweinspired.com^
+||awej1m7rwu.com^
 ||awesomebooks.com^
 ||awesomecherry.org^
 ||awifi.cn^$third-party
@@ -14026,6 +14028,7 @@ yydstxt*.com/js/html
 ||epcicgames.com^
 ||epcmolding.com^
 ||epdesktopapps.com^
+||epfbzwz7ni.com^
 ||ephothuwi.com^
 ||epiccrowdcontrol.com^
 ||epicgameshubham.com^
@@ -24316,6 +24319,7 @@ yydstxt*.com/js/html
 ||mmarcel.com^
 ||mmavlino.com^
 ||mmaweekly.com^
+||mmawgksv3.com^
 ||mmbaicdn.com^
 ||mmbest2026.top^
 ||mmcreation.com^
@@ -27123,6 +27127,7 @@ yydstxt*.com/js/html
 ||p78vz5tcho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
+||p8v8ww8rs.com^
 ||p99c3kwxg.com^
 ||pa-cd.com^
 ||pa-roots.net^
@@ -29124,6 +29129,7 @@ yydstxt*.com/js/html
 ||qixingquan.com/partner/
 ||qixingquan.com/qxq-images/dawangka.png
 ||qixingquan.com/qxq-images/js/qxq_t.js
+||qixw9yf7wy.com^
 ||qiydigatu.com^
 ||qiyeb.iaskbus.com^
 ||qiyegongqiu.net^
@@ -31200,6 +31206,7 @@ yydstxt*.com/js/html
 ||sdspsm.com^
 ||sdss3.org^
 ||sduhsd.net^
+||sdveio8xk2.com^
 ||sdvisit.com^
 ||sdwfmsd.com^
 ||sdxinyuhang.com^
