@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202611300115
-! Last modified: 30 Nov 2026 01:15 UTC
+! Version: 202611300551
+! Last modified: 30 Nov 2026 05:51 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -1895,9 +1895,12 @@ a2zapk.io###modalpop
 ad.newaddiscover.com
 baidu.com/heicha/mm/2027/acs-2027.js?
 baidu.com/mo/q/recommendpb/
+bbs.oneplus.com##.oneplus-app
+coolapk.com##.fixed-button
 coolinet.net###videoPostContent>p
 duckduckgo.com##.js-atb-banner
 eastmoney.com###openinapp
+gamersky.com###gsWapBottomAppOpen
 gamersky.com/@adSystem/
 gamersky.com/ad/
 gamersky.com/newAd/
@@ -1926,7 +1929,9 @@ meijutt.*/js/pcjs/
 myqqjd.com###mobile-bottom-ad
 sav123.com##.c-ad-pop
 sina.cn###float-btn
+sina.cn##.btn-finance-cj-callup
 sina.cn##.m-guss-caijing
+sina.com.cn/api/app/shms_ai_hotnews.json?
 smzdm.com##.damo-footer-open-app
 sohu.com###CallAppContainer
 songzimanhua.com##.reader-floating-tools
@@ -1934,7 +1939,6 @@ toutiao.com##.m-bottom-container
 txrjy.com###tryOpenApp
 ubmcmm.baidustatic.com
 v=2&adZones
-wap.gamersky.com###gsWapBottomAppOpen
 ws://*/api/wss/getnotreadcount$third-party
 wss://*.xyz:*?e=$third-party
 wss://*.xyz:*?x=$third-party
@@ -1960,7 +1964,9 @@ yydstxt*.com/js/html
 |https://eporner.com/static/popCode-
 |https://facebook.com/tr/?id=
 |https://file.caixin.com/wapchannel/all/js/openInApp.js?
+|https://ghxi.com/wp-content/plugins/gh-lib/static/js/page.min.js?
 |https://ghxi.com/wp-content/plugins/wp-opt/static/js/front.min.js?
+|https://ghxi.com/wp-content/themes/AeroCorePro/static/js/single.__TRACE__.min.js?
 |https://guazimanhua.com/assets/metrics/daily-hot.js?
 |https://gw.m.163.com/search/api/v2/wap/rolling-word?
 |https://haijiaoshipin.com/build/assets/popup-
@@ -1972,8 +1978,10 @@ yydstxt*.com/js/html
 |https://heiliao.com/index/statistics_common
 |https://image.uczzd.cn/?id=
 |https://j.gamersky.com/g/gamersky.guop.cps.js
+|https://js.zol.com.cn/wappv.js
 |https://m.163.com/touch/api/paid-article/well-chosen-rec-list?
 |https://m.163.com/touch/behavior.html?
+|https://m.manhuazhan.com/poster/zj-
 |https://m.mydrivers.com/m/relatednews.ashx?
 |https://m.sm.cn/adclick?
 |https://mhjia.com/js/foot.js?
@@ -1992,6 +2000,7 @@ yydstxt*.com/js/html
 |https://www.dpsp1.com/apijs/lunbo/lunboding.js?v=
 |https://www.ghxi.com/wp-content/plugins/wp-opt/static/js/ai-summary.min.js?
 |https://www.pornbest.org/site/stat?
+|https://www.qchannel03.cn/1.gif?
 |https://xchina.co/scripts/push.js?
 |https://xchina.fit/ajax.php
 |https://ycymh.com/poster/zj-
@@ -7633,6 +7642,7 @@ yydstxt*.com/js/html
 ||bdxwfvlszerxbi.com^
 ||bea-s.dinghuoche.com^
 ||beachcamera.com^
+||beacon.sina.com.cn^
 ||beaconusercontent.com^
 ||beadsbohemia.com^
 ||beadsofcambay.com^
@@ -13320,6 +13330,7 @@ yydstxt*.com/js/html
 ||e90m7tos2.com^
 ||e926.net^
 ||e9377f.com^$rewrite=abp-resource:blank-mp3,domain=eastday.com
+||e9569c4ylc.com^
 ||e9er.com^
 ||e9zrvermi.com^
 ||ea3w.com/pv.js
@@ -19570,6 +19581,7 @@ yydstxt*.com/js/html
 ||initxa.com^
 ||initxx.com^
 ||initzz.com^
+||injsbwqug6.com^
 ||inktastic.com^
 ||inlandempireelectrician.com^
 ||inletkeeper.org^
@@ -28880,6 +28892,7 @@ yydstxt*.com/js/html
 ||pvjuzdikhrbblo.com^
 ||pvkv5eb9.com^
 ||pvlimitless.com^
+||pvnwap.zol.com.cn^
 ||pvphq.com^
 ||pvstory.com^
 ||pvtd.cn^
@@ -29409,6 +29422,7 @@ yydstxt*.com/js/html
 ||quolnity.xyz^
 ||quotefleet.net^
 ||quotepark.com^
+||quotes.sina.cn/cn/api/openapi.php/
 ||quotescosmos.com^
 ||quotessence.com^
 ||quotestats.com^
@@ -29502,6 +29516,7 @@ yydstxt*.com/js/html
 ||r30vhf31sv.com^
 ||r34tube.com^
 ||r3owners.net^
+||r3qyp7j9t4.com^
 ||r3sub.com/nb/
 ||r40xff8q48.com^
 ||r44r4l5na1.com^
@@ -31020,6 +31035,7 @@ yydstxt*.com/js/html
 ||saypromo.net^
 ||says.com^
 ||sbbd1.qulishi.com^
+||sbeacon.sina.com.cn^
 ||sberopedia.org^
 ||sbicaps.com^
 ||sbimotor.com^
@@ -37204,6 +37220,7 @@ yydstxt*.com/js/html
 ||wap1.laogu.wang^
 ||wapakdailynews.com^
 ||waploaded.com^
+||wappv.zol.com.cn^
 ||waptrick.com^
 ||wapvv.com^
 ||warcraftdb.com^
@@ -37645,6 +37662,7 @@ yydstxt*.com/js/html
 ||widgethost.com^
 ||widgetserver.com^
 ||widgetwhats.com^
+||wiedb4i1np9nxcd3.net^
 ||wiedow.com^
 ||wieuc.com^
 ||wifieasy.cn^
@@ -38626,6 +38644,7 @@ yydstxt*.com/js/html
 ||xn--ghq880n3na965a.com^
 ||xn--ghqu5fm27b67w.com^
 ||xn--gps-8y0gm25n.xn--55qx5d^
+||xn--jc2a749bpa.com^
 ||xn--o3caafld1cf0cwe8b4hf6czc.com^
 ||xn--rrum-5qa.com^
 ||xnand.xyz^
