@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202611290030
-! Last modified: 29 Nov 2026 00:30 UTC
+! Version: 202611300115
+! Last modified: 30 Nov 2026 01:15 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2513,6 +2513,7 @@ yydstxt*.com/js/html
 ||1azx1.net^
 ||1bdy5sl4fc.com^
 ||1bfyf3.com^
+||1boicxhlf.com^
 ||1bronco.com^
 ||1bsb5sic0.com^
 ||1buu1.penyouw.com^
@@ -3228,6 +3229,7 @@ yydstxt*.com/js/html
 ||4enoch.org^
 ||4etanitim.com^
 ||4eyn3s9wj.com^
+||4f1z98lfk.com^
 ||4f8g9foqwy.com^
 ||4fd0jlybx.com^
 ||4gameforum.com^
@@ -3502,6 +3504,7 @@ yydstxt*.com/js/html
 ||58hgj.com^
 ||58house.com^
 ||58mck.com^
+||58nr3b795t.com^
 ||58tg.com^$third-party
 ||59029.com^
 ||5915060.xyz^
@@ -3930,6 +3933,7 @@ yydstxt*.com/js/html
 ||7kankan.com/scripts/new/indext
 ||7klc3u75r.com^
 ||7kqn7qz4g4.com^
+||7kyqz7yew.com^
 ||7lavkpncj.com^
 ||7magjd84rd.com^
 ||7mmtv.tv/js/ad_js/
@@ -4263,6 +4267,7 @@ yydstxt*.com/js/html
 ||953615.xyz^
 ||9553.com/otherhtml/
 ||95590.org/v1.
+||956uhpwsk.com^
 ||958818.xyz^
 ||958shop.com^
 ||95d684gnf.com^
@@ -4543,6 +4548,7 @@ yydstxt*.com/js/html
 ||a8qwjt7dwi.com^
 ||a8wqu3fbmk.com^
 ||a9af1ec3fd.com^
+||a9i8pbrx1.com^
 ||aa.gushiwen.org^
 ||aa.xiangxiangmf.com^
 ||aa2hzrmu9.com^
@@ -22619,6 +22625,7 @@ yydstxt*.com/js/html
 ||ll4d0puaa2.com^
 ||lladro.com^
 ||llandgroup.com^
+||llc9tfy4r.com^
 ||lle6t62id.com^
 ||llewyort.org^
 ||llguanglisf.com^
@@ -25587,7 +25594,6 @@ yydstxt*.com/js/html
 ||newormedia.com^
 ||newportfasteners.com^
 ||newportri.com^
-||newreleases.io^
 ||newrelic.com^
 ||news-herald.com^
 ||news.cn/2021detail/js/booklist.js
@@ -26788,6 +26794,7 @@ yydstxt*.com/js/html
 ||operadds.com^
 ||operafootball.com^
 ||operation67.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -27594,6 +27601,7 @@ yydstxt*.com/js/html
 ||permanentbacklinks.com^
 ||permies.com^
 ||permissible67.com^
+||permutation63.com^
 ||permutive.com^
 ||perniaspopupshop.com^
 ||perpheads.com^
@@ -30143,6 +30151,7 @@ yydstxt*.com/js/html
 ||rf10b9mq8.com^
 ||rf23ecvf4.com^
 ||rf7wv5iip.com^
+||rfi50ystf0.com^
 ||rficy.com^
 ||rfidworld.com.cn/js/a.js
 ||rfidworld.com.cn/js/b.js
@@ -31249,7 +31258,6 @@ yydstxt*.com/js/html
 ||sebateileparts.com^
 ||secclean.com^
 ||seccs.org^
-||sechub.in^
 ||seckd-cname.com^
 ||seco.com^
 ||secondlifetranslations.com^
@@ -34544,6 +34552,7 @@ yydstxt*.com/js/html
 ||tibia-wiki.com^
 ||tibiaking.com^
 ||tibihua.com^
+||tibjwishrj.icu^
 ||ticati.com^
 ||tickeron.com^
 ||tickerreport.com^
@@ -39805,6 +39814,7 @@ yydstxt*.com/js/html
 ||zh-winrar.com.cn^
 ||zh4qnnf63.com^
 ||zh51home.com^
+||zh8h597h9.com^
 ||zhainanba.org/ac/
 ||zhan.com^*/middle_ad_modal.js
 ||zhangyuyidong.cn^$third-party
