@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612010855
-! Last modified: 01 Dec 2026 08:55 UTC
+! Version: 202612021533
+! Last modified: 02 Dec 2026 15:33 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2762,6 +2762,7 @@ yydstxt*.com/js/html
 ||2873756.xyz^
 ||287mm.com/6-js/
 ||2898.com/index/flowexchange/getgoods?
+||28fszdygm6.com^
 ||28gfarm.com^
 ||28hse.com/adsman/www/images/
 ||28ksw.com^*/0
@@ -3578,6 +3579,7 @@ yydstxt*.com/js/html
 ||5f16g6zr.com^
 ||5f1qyi04vz.com^
 ||5flow.net^
+||5fth4fidc4.com^
 ||5fz.cc/t/aimg/tao
 ||5gswag.com^
 ||5gumofang.com^
@@ -3615,6 +3617,7 @@ yydstxt*.com/js/html
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
 ||5pub.com^
+||5pziu06m3k.com^
 ||5qnyx6k5w.com^
 ||5qpogztzt.com^
 ||5qs.net^
@@ -3819,6 +3822,7 @@ yydstxt*.com/js/html
 ||6w4ix4bxz1.com^
 ||6wm.top^
 ||6wresearch.com^
+||6x0gmnmz4.com^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
 ||6zc7gvmavf.com^
@@ -3934,6 +3938,7 @@ yydstxt*.com/js/html
 ||7gdy.com^
 ||7h3fb2.com^
 ||7hc5zpcv6.com^
+||7hls4nizt.com^
 ||7ho8oc3svg.com^
 ||7hyey4zbh5.xyz^
 ||7hyy.com^
@@ -4536,6 +4541,7 @@ yydstxt*.com/js/html
 ||a2.xinhuanet.com^
 ||a2pfs5k90i.com^
 ||a2put.chinaz.com^
+||a2qdbb2eoa.com^
 ||a2verify.com^
 ||a2zmarketresearch.com^
 ||a2zplaces.com^
@@ -15538,6 +15544,7 @@ yydstxt*.com/js/html
 ||fluxerusercontent.com^
 ||fluxsp.com^
 ||flwadw.com^
+||fly0g99vw.com^
 ||flyclothing.com^
 ||flycomm-speed.com^
 ||flyert.com.cn^
@@ -21092,6 +21099,7 @@ yydstxt*.com/js/html
 ||jp1357.com/addon/
 ||jp2468.com/addon/
 ||jp2468.com/api/vip/vipshow.php
+||jp3a3a6nzf.com^
 ||jp532fdo5.com^
 ||jpadilla.com^
 ||jpar.com^
@@ -21848,6 +21856,7 @@ yydstxt*.com/js/html
 ||kitty-kats.net^
 ||kittyfunny.com^
 ||kiuee8.com^
+||kiuys812v6.com^
 ||kivitv.com^
 ||kiwi8.top/media/plugins/jquery_confirm/
 ||kiwibit.com^
@@ -25412,6 +25421,7 @@ yydstxt*.com/js/html
 ||multikulti.com^
 ||multimango.com^
 ||multimatechopin.com^
+||multinomial25.com^
 ||multiple46.top^
 ||multiplication29.top^
 ||multiplicator98.com^
@@ -30146,6 +30156,7 @@ yydstxt*.com/js/html
 ||qvbmrihg.com^
 ||qvfvah7jyb.com^
 ||qvijpi426.com^
+||qvpublish.com/imp.
 ||qvsihhtz.com^
 ||qvttadnmvuyfunkq.top^
 ||qvvktvbv.com^
@@ -31473,6 +31484,7 @@ yydstxt*.com/js/html
 ||s.zixuntop.com^
 ||s002o2hkg.com^
 ||s00hv1jp8.com^
+||s038i8oe9r.com^
 ||s0cs0i.com^
 ||s0khf11i8.com^
 ||s0p6s02x28.com^
@@ -34683,6 +34695,7 @@ yydstxt*.com/js/html
 ||tdsbx27.cn^
 ||tdwl.net^
 ||tdxs5.cc/m
+||te4k34oqgm.com^
 ||teacher.php.cn/php/
 ||teacherdirect.com^
 ||teacheron.com^
@@ -40402,6 +40415,7 @@ yydstxt*.com/js/html
 ||yxdown.com/cj/
 ||yxdown.com/zt/zt/js/zt.js
 ||yxdown.com^
+||yxgpywaskxbogz.com^
 ||yxgtxt.com^
 ||yxgyzhs.com^
 ||yximgs.com/bs2/adcarsku/*.gif
