@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612021533
-! Last modified: 02 Dec 2026 15:33 UTC
+! Version: 202612032007
+! Last modified: 03 Dec 2026 20:07 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -3188,6 +3188,7 @@ yydstxt*.com/js/html
 ||45902756.xyz^
 ||459292.xyz^
 ||45lc9mx79ab.com^
+||45myi5mxf.com^
 ||460estore.com^
 ||462153342.xyz^
 ||465591339.xyz^
@@ -3322,6 +3323,7 @@ yydstxt*.com/js/html
 ||4y13js.work^
 ||4yduy53ik.com^
 ||4z48fqo12n.com^
+||4z6d2u4uu.com^
 ||4zdv89h6twv.com^
 ||4zm6p17ppr.com^
 ||5.ccutu.com^
@@ -4601,6 +4603,7 @@ yydstxt*.com/js/html
 ||aapa.org^
 ||aapkerala.org^
 ||aapm.org^
+||aar2axdd3.com^
 ||aarems.org^
 ||aarome.org^
 ||aarray.cn^
@@ -24607,8 +24610,10 @@ yydstxt*.com/js/html
 ||mhslicensing.com^
 ||mhtwyat.com^
 ||mhukzoikt.com^
+||mhw00qjpn.com^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mi6community.com^
 ||miacdn.com^
 ||miamastore.com^
@@ -27784,6 +27789,7 @@ yydstxt*.com/js/html
 ||p5si0mu8u7.com^
 ||p66jed4iv.com^
 ||p6iytzsxo.com^
+||p6kw8oizo.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
@@ -29765,6 +29771,7 @@ yydstxt*.com/js/html
 ||qf51ho9qtz.com^
 ||qfang.com^
 ||qfc4ac1f6.com^
+||qfc8iw6zn.com^
 ||qgckb3ov46.com^
 ||qgithub.com^
 ||qgreedreau.com^
@@ -32965,6 +32972,7 @@ yydstxt*.com/js/html
 ||slow-sky.com^
 ||slowianka-nails.com^
 ||slowniczek.com^
+||slprwfs5k.com^
 ||slrclub.com^
 ||slslxx.com^
 ||slurrywomena.com^
@@ -37995,6 +38003,7 @@ yydstxt*.com/js/html
 ||wacaprogram.org^
 ||waccobb.net^
 ||wach.com^
+||wackighuqaposf.com^
 ||wacowla.com/wp-content/plugins/popover/js/
 ||wadhefa.com^
 ||wadtube.com^
@@ -38788,6 +38797,7 @@ yydstxt*.com/js/html
 ||womenonweb.org^
 ||wondercanvas.com^
 ||wondergame.net^
+||wondering12.com^
 ||wonderlandmodels.com^
 ||wondermural.com^
 ||wonderpuzzles.com^
