@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612032007
-! Last modified: 03 Dec 2026 20:07 UTC
+! Version: 202612050144
+! Last modified: 05 Dec 2026 01:44 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -748,7 +748,6 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /sxgg/13
 /tanad.js
 /tanchuan.htm$popup,third-party
-/tb/_/video_frs_head_
 /tb/img/hg/hg.gif?
 /telegram-loader.js?
 /template/*/adm/
@@ -3059,6 +3058,7 @@ yydstxt*.com/js/html
 ||3fa-media.com^
 ||3fatchicks.com^
 ||3fcu1sqox2.com^
+||3fqhf6ti2.com^
 ||3g.cn/baidualading/
 ||3g.cn/index.php?s=index/adv&
 ||3g.qq.com/lview?
@@ -3730,6 +3730,7 @@ yydstxt*.com/js/html
 ||6763816.xyz^
 ||6789.net^$third-party
 ||678short5.com^
+||67pu1g7bix.com^
 ||67qlvj0jcj.com^
 ||681znub3xp.com^
 ||6820tp1.com^
@@ -6856,6 +6857,7 @@ yydstxt*.com/js/html
 ||attractivereception.com^
 ||attrifytech.com^
 ||attrsense.com^
+||atuxgizstgpwkl.com^
 ||atvaltas.com^
 ||atvconnection.com^
 ||atvnewsonline.com^
@@ -7706,7 +7708,6 @@ yydstxt*.com/js/html
 ||bdstatic.com/searchbox/icms/searchbox/img/*.jpg
 ||bdstatic.com/static/article/widget/left-promo/
 ||bdstatic.com/static/searchresult/widget/pagedisordertip/
-||bdstatic.com/tb/img/icon_coo_operation_
 ||bdstatic.com^*/container/module/bottombanner/
 ||bdstatic.com^*/fullpage-pop/
 ||bdstatic.com^*/her/static/indexher/pkg/treasure.
@@ -8552,6 +8553,7 @@ yydstxt*.com/js/html
 ||bombayharbor.com^
 ||bomberstream.xyz^
 ||bomboogie.com^
+||bon.qq.com/bon
 ||bonad.io^
 ||bonanzastatic.com^
 ||bonanzatyre.com^
@@ -13888,6 +13890,7 @@ yydstxt*.com/js/html
 ||elaosboa.com^
 ||elasticrates.com^
 ||elauwit.net^
+||elbbpqdwh2.com^
 ||elbe-dev.com^
 ||elbruspharma.com^
 ||elchapuzasinformatico.com^
@@ -17246,6 +17249,7 @@ yydstxt*.com/js/html
 ||gp.zaiyunli.cn^
 ||gp123.cc/20*ad/
 ||gp2mi428s.com^
+||gp3p62y644.com^
 ||gpb.org^
 ||gpbikes.com^
 ||gpcasla.org^
@@ -17659,6 +17663,7 @@ yydstxt*.com/js/html
 ||guyuxiu.cn^
 ||guzheng.cn^
 ||gv0a0qcb0e.com^
+||gv0c5bmz8u.com^
 ||gvdraftingdesign.com^
 ||gvje.cn^
 ||gvkpil.com^
@@ -19545,6 +19550,7 @@ yydstxt*.com/js/html
 ||igastronomic.com^
 ||iggrowth.cn^
 ||igi-group.com^
+||igidx20u6.com^
 ||iglcoatings.com^
 ||igmate.net^
 ||ignboards.com^
@@ -20925,6 +20931,7 @@ yydstxt*.com/js/html
 ||jiuzhicui.com^
 ||jivanchi.com^
 ||jixgkxfhfp.icu^
+||jixgylusaz.icu^
 ||jixiangming.com^
 ||jixom3.com^
 ||jiyingdm.com/js/loadingshow.html
@@ -26936,6 +26943,7 @@ yydstxt*.com/js/html
 ||o1.jyjyj.cn^
 ||o17kbwlq9p.com^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o28wg9kq8i.com^
 ||o2x4h2txrc.com^
 ||o35jufwu6.com^
@@ -27036,6 +27044,7 @@ yydstxt*.com/js/html
 ||oemvwshop.com^
 ||oewpi.com^
 ||oeya.com^$domain=myptt.cc
+||of224usrpq.com^
 ||of384py2xt.com^
 ||ofajs.com^
 ||ofedge.io^
@@ -30979,6 +30988,7 @@ yydstxt*.com/js/html
 ||rightwebsolution.com^
 ||rigmodels.com^
 ||riilabmhzs.icu^
+||riilowasuc.icu^
 ||riju.com/pr/$domain=jpfans.com|jpseek.com
 ||rikoooo.com^
 ||rimalmotors.com^
@@ -34418,6 +34428,7 @@ yydstxt*.com/js/html
 ||t19olm6fd.com^
 ||t1ufw6nz5f.com^
 ||t298jlqqf.com^
+||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
 ||t2rytwsha.com^
@@ -34429,6 +34440,7 @@ yydstxt*.com/js/html
 ||t6ec3seyq.com^
 ||t6forum.com^
 ||t6r-rotator-marketingg.com^
+||t77uhajw5f.com^
 ||t7fv5mjt8i.com^
 ||t7h2otlhd.com^
 ||t7ywa5ai3.com^
@@ -36141,6 +36153,7 @@ yydstxt*.com/js/html
 ||trophify.org^
 ||trophycoins.com^
 ||tropozillin.com^
+||trouble54.com^
 ||trouupjeu.com^
 ||trouver-tech.com^
 ||trovalix.xyz^
@@ -36639,6 +36652,7 @@ yydstxt*.com/js/html
 ||udn.com/common2/iframe/
 ||udtnjdhtdb.com^
 ||udwz84qia.com^
+||udyfuqdqndbwef.com^
 ||udzpel.com^
 ||ueaeahze.com^
 ||ueberlebensschule.com^
@@ -37765,6 +37779,7 @@ yydstxt*.com/js/html
 ||volico.com^
 ||volkswagenofclarksville.com^
 ||volkszaehler.org^
+||volleyball32.com^
 ||vollink.com^
 ||volocars.com^
 ||volonte-d.com^
@@ -38955,6 +38970,7 @@ yydstxt*.com/js/html
 ||ws6project.com^
 ||ws9jdpz802.com^
 ||wsa1ov5uo.com^
+||wsbjknoa.com^
 ||wsbridge.com^
 ||wscaduniverse.com^
 ||wsforums.org^
