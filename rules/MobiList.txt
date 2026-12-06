@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612050144
-! Last modified: 05 Dec 2026 01:44 UTC
+! Version: 202612060055
+! Last modified: 06 Dec 2026 00:55 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -3093,6 +3093,7 @@ yydstxt*.com/js/html
 ||3loumao.org^
 ||3lxk4afsb.com^
 ||3mads.com^
+||3n8jw0lox.com^
 ||3nbf4.com^
 ||3nopvvhju5.com^
 ||3o6a7kbcwo.com^
@@ -3997,6 +3998,7 @@ yydstxt*.com/js/html
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
+||7v53dxikm.com^
 ||7w7kditsz.com^
 ||7wizards.net^
 ||7wzx9.com/tbad.
@@ -8121,6 +8123,7 @@ yydstxt*.com/js/html
 ||bills-exhausts.com^
 ||billsmusic.com^
 ||bim99.cn^
+||bimbahnsgd.icu^
 ||bimbutzhlm.icu^
 ||bimexcellence.org^
 ||bimiacg*.net/template/joeleo/asset/js/jquery.leeleo.js
@@ -12767,6 +12770,7 @@ yydstxt*.com/js/html
 ||djname.info^
 ||djrankings.org^
 ||djs.baomihua.com^
+||djtrwjhlz.com^
 ||djx3um1my.com^
 ||djyos.org^
 ||djzgysg.com^
@@ -16005,6 +16009,7 @@ yydstxt*.com/js/html
 ||ftswz.cn^
 ||fu-tu-re.com^
 ||fu12367.com^
+||fu9v9kac4f.com^
 ||fualta.org^
 ||fubo18.com^
 ||fucd.com^
@@ -16203,6 +16208,7 @@ yydstxt*.com/js/html
 ||g4d2cox74f.com^
 ||g4dgp989f.com^
 ||g4z8712756.com^
+||g5by4yd5y.com^
 ||g5xu1dslr6.com^
 ||g64njjhyh.com^
 ||g66ryy88z.com^
@@ -19155,6 +19161,7 @@ yydstxt*.com/js/html
 ||hvacdiscounters.com^
 ||hvmhu2940637fafa.com^
 ||hvqyf.cn^
+||hw8jjyemv9.com^
 ||hwahae.com^
 ||hwbattle.com^
 ||hwdns.net^
@@ -23590,6 +23597,7 @@ yydstxt*.com/js/html
 ||lxhausys.com^
 ||lxmicro.net^
 ||lxneq2940637fafa.com^
+||lxrc3jul4.com^
 ||lxs.net^
 ||lxting.com^
 ||lxyun.xyz^
@@ -36038,6 +36046,7 @@ yydstxt*.com/js/html
 ||travelconline.com^
 ||traveldailymedia.com^
 ||travelertransfer.com^
+||traveling76.com^
 ||travelkh.com^
 ||travelko.com^
 ||travelsouthdakota.com^
@@ -40426,6 +40435,7 @@ yydstxt*.com/js/html
 ||yvlz.cn^
 ||yw-p.com^
 ||yw11.com^
+||ywasssvozjbewl.com^
 ||ywjzzs.com^
 ||ywlfc.com^
 ||ywmdtj.com^
