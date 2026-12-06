@@ -4,7 +4,7 @@
 @@||bing.com/fd/ls/GLinkPing.aspx?
 @@https://gitee.com/damengzhudamengzhu/guanggaoguolv
 !
-! ======== General & Network Blocking ========
+! ==== General & Network Blocking ====
 !
 ! -------- port --------
 .com:23704/js/
@@ -82,6 +82,8 @@ _ads.html?
 /scripts/myDialog/core-ui.
 /scripts/myDialog/myDialog.
 /static/ads/js/adm.js
+/static/deferred-ads.js?
+/static/pop-traffic-tracker.js?
 /telegram-loader.js?
 /trackad.js
 /uni-ggs.js?version=
@@ -155,7 +157,7 @@ _14c14p14v.js
 /pinglun/css/pinglun.css?
 /static/ads/css/ad.css
 !
-! ============== Ad-Networks ==============
+! ========== Ad-Networks ==========
 !
 ! -------- Domain-level --------
 ||h5.analytics.126.net^
@@ -242,7 +244,7 @@ ad.newaddiscover.com
 ||xn--gps-8y0gm25n.xn--55qx5d^
 ||xn--jc2a749bpa.com^
 !
-! ================ TEMP ================
+! ============ TEMP ============
 !
 @@||hj260302818.top^
 @@||imgclh.com^
@@ -257,12 +259,14 @@ ad.newaddiscover.com
 ||2659457eecc77fa00comprelu.cc^
 ||500outenterprises.net^
 ||ah7907.com^
+||ali711.xyz^
 ||ailaoyanglao.com^
 ||andallthemise.org^
 ||announcenutshell.com^
 ||api.guaziapp.com^
 ||attractivereception.com^
 ||avvobqwi.in^
+||cdn88cloud.com^
 ||cdnweb.win^
 ||cloudyjacket.com^
 ||comprelu.cc^
@@ -312,6 +316,7 @@ ad.newaddiscover.com
 ||yfrwa.cn^
 ||yronesefurther.org^
 !
+||eecn.org.cn/inject/
 ! ======== W ========
 !
 @@||cloudfront.net^$domain=nytimes.com
@@ -338,6 +343,7 @@ baidu.com/mo/q/recommendpb/
 ||p3-sign.toutiaoimg.com/tos-cn-i-eyfl5e3fp8/
 |https://api.toutiaoapi.com/api/news/feed/v88/?
 ||sf3-cdn-tos.toutiaostatic.com/obj/card-platform/
+||security.zijieapi.com/api/metrics/
 !
 ! Cloudflare
 ||cdnjs.cloudflare.com/ajax/libs/fuckadblock/
@@ -403,7 +409,10 @@ https://cyppt.com/novel/js/wp-embed.min.js?
 |https://doubaomanhua.com/index/ajax/pv
 |https://doubaomanhua.com/assets/js/pv.js
 |https://www.dpsp1.com/apijs/lunbo/lunboding.js?v=
+|https://www.guazimanhua.com/assets/analytics/baidu-tongji.js
 |https://guazimanhua.com/assets/metrics/daily-hot.js?
+|https://www.guazimanhua.com/assets/reader/mobile-bottom-ad.js?
+|https://www.guazimanhua.com/assets/reader/mobile-top-static-ad.js
 |https://hanguomanhua.me/cache.js
 |https://hanguomanhua.me/style2/001.gif
 |https://hanguomanhua.me/style2/fc.js
@@ -466,6 +475,7 @@ https://cyppt.com/novel/js/wp-embed.min.js?
 ||xxav.one/i/app/
 |https://ytsptv.com/popup_api.php?
 |https://ytsptv.com/right_float_api.php?
+|https://xfuliji.org/embed/search-result-ads
 ! 
 ! News
 ||s6.music.126.net/puzzle/$script
@@ -527,7 +537,7 @@ sina.com.cn/api/app/shms_ai_hotnews.json?
 ||ghxi.com/wp-content/plugins/gh-ShortCode/
 |https://www.ghxi.com/wp-content/plugins/wp-opt/static/js/ai-summary.min.js?
 |https://ghxi.com/wp-content/plugins/wp-opt/static/js/front.min.js?
-|https://ghxi.com/wp-content/plugins/gh-lib/static/js/page.min.js?
+|https://www.ghxi.com/wp-content/plugins/gh-lib/static/js/page.min.js?
 |https://ghxi.com/wp-content/themes/AeroCorePro/static/js/single.__TRACE__.min.js?
 |https://sobt18.icu/Public/static/js/common.js?
 !
