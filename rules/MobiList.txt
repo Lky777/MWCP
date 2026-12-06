@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612060055
-! Last modified: 06 Dec 2026 00:55 UTC
+! Version: 202612061017
+! Last modified: 06 Dec 2026 10:17 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -733,10 +733,12 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /static/ads/js/adm.js
 /static/adsview/
 /static/common/js/djlib_
+/static/deferred-ads.js?
 /static/fushuba/js/wap.js
 /static/idingdian/idd.
 /static/img/*.gif
 /static/js/pop_promotion.js?v=
+/static/pop-traffic-tracker.js?
 /static/tb/kyqp.gif
 /static/upload/adsbanner/
 /statics/recommend/bense.gif
@@ -1963,7 +1965,6 @@ yydstxt*.com/js/html
 |https://eporner.com/static/popCode-
 |https://facebook.com/tr/?id=
 |https://file.caixin.com/wapchannel/all/js/openInApp.js?
-|https://ghxi.com/wp-content/plugins/gh-lib/static/js/page.min.js?
 |https://ghxi.com/wp-content/plugins/wp-opt/static/js/front.min.js?
 |https://ghxi.com/wp-content/themes/AeroCorePro/static/js/single.__TRACE__.min.js?
 |https://guazimanhua.com/assets/metrics/daily-hot.js?
@@ -1997,11 +1998,16 @@ yydstxt*.com/js/html
 |https://veryim.com/template/veryim/qtjs/bottom.js
 |https://www.99re.com/player/html.php?
 |https://www.dpsp1.com/apijs/lunbo/lunboding.js?v=
+|https://www.ghxi.com/wp-content/plugins/gh-lib/static/js/page.min.js?
 |https://www.ghxi.com/wp-content/plugins/wp-opt/static/js/ai-summary.min.js?
+|https://www.guazimanhua.com/assets/analytics/baidu-tongji.js
+|https://www.guazimanhua.com/assets/reader/mobile-bottom-ad.js?
+|https://www.guazimanhua.com/assets/reader/mobile-top-static-ad.js
 |https://www.pornbest.org/site/stat?
 |https://www.qchannel03.cn/1.gif?
 |https://xchina.co/scripts/push.js?
 |https://xchina.fit/ajax.php
+|https://xfuliji.org/embed/search-result-ads
 |https://ycymh.com/poster/zj-
 |https://yeyou-cps.gamersky.com/AdStatistics/
 |https://ytsptv.com/popup_api.php?
@@ -2610,6 +2616,7 @@ yydstxt*.com/js/html
 ||1uei2j0mz0.com^
 ||1ujz59h62z.com^
 ||1urjtp1t6.com^
+||1v8s1md377.com^
 ||1vb.net^
 ||1vd2esrss.com^
 ||1went.net^
@@ -3804,6 +3811,7 @@ yydstxt*.com/js/html
 ||6o719vq4x.com^
 ||6opo.com^
 ||6ovzwbq4o.com^
+||6oyp8fdhex.com^
 ||6p6vcukqz.com^
 ||6pan.cc/ps/vip.jpg
 ||6park.com/img/*0.gif
@@ -5751,6 +5759,7 @@ yydstxt*.com/js/html
 ||ali213.net/static/js/kv
 ||ali213.net/zt/twtk/images/tzxf.png
 ||ali213.net^*/promotion/
+||ali711.xyz^
 ||alia-prod.com^
 ||aliahmedali.com^
 ||alibaba.com/async/b2bad.
@@ -9766,6 +9775,7 @@ yydstxt*.com/js/html
 ||cdn77.org^*.mp4|
 ||cdn8088.com^
 ||cdn88cloud.com^
+||cdn88cloud.com^
 ||cdn93d99x0e.23bei.com^
 ||cdnagesdb.com^
 ||cdnbaby.com^
@@ -13326,6 +13336,7 @@ yydstxt*.com/js/html
 ||durafastlabel.com^
 ||durev-inc.xyz^
 ||durev-keys.com^
+||durh8bqy5e.com^
 ||durukanbal.com^
 ||durunetwork.com^
 ||dushuh.com^
@@ -13778,6 +13789,7 @@ yydstxt*.com/js/html
 ||ee17.com^
 ||eeaconference.com^
 ||eechicha.com^
+||eecn.org.cn/inject/
 ||eedstljj.com^
 ||eefcdn.com/promotion/module/module.
 ||eei663.com^
@@ -16220,6 +16232,7 @@ yydstxt*.com/js/html
 ||g874v3fpi3s1.com^
 ||g89eyc8a1.com^
 ||g8nwdolod.com^
+||g94qqcmsqw.com^
 ||g9cvic3khh.com^
 ||ga1.3dmgame.com^
 ||gaaboard.com^
@@ -32075,6 +32088,7 @@ yydstxt*.com/js/html
 ||securepower.com^
 ||securetrackingnode.com^
 ||securitasclient.net^
+||security.zijieapi.com/api/metrics/
 ||securityannex.net^
 ||securitybenefit.com^
 ||securityboulevard.com^
