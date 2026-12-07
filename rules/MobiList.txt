@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612061017
-! Last modified: 06 Dec 2026 10:17 UTC
+! Version: 202612070107
+! Last modified: 07 Dec 2026 01:07 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2592,6 +2592,7 @@ yydstxt*.com/js/html
 ||1okxxe67d.com^
 ||1ovzgs15u.com^
 ||1p5j4qb3zc.com^
+||1phnr4w78.com^
 ||1phyxws373.com^
 ||1ppt.com/ad$image
 ||1pt7wq8di.com^
@@ -3163,6 +3164,7 @@ yydstxt*.com/js/html
 ||4158249.xyz^
 ||4185597.xyz^
 ||41vtzzt0s.com^
+||41y6xq3e4i.com^
 ||422550.xyz^
 ||4249350.xyz^
 ||4275.com/css/91kf.
@@ -23468,6 +23470,7 @@ yydstxt*.com/js/html
 ||lswjjd1.com^
 ||lsxceleration.com^
 ||lt3f9p5ox2.com^
+||lt51ysm6y7.com^
 ||lt61.cn^
 ||lt888.xyz^
 ||ltbbjzwmdavdny.com^
@@ -31805,6 +31808,7 @@ yydstxt*.com/js/html
 ||sbg-systems.com^
 ||sbimotor.com^
 ||sbiqukan.com^
+||sbjwi560s.com^
 ||sbkmexico.com^
 ||sbmania.net^
 ||sbo8.com/static/theme/js/bottom.
@@ -34948,6 +34952,7 @@ yydstxt*.com/js/html
 ||texnet.com.cn/images/cnbanner/
 ||texnet.com.cn^
 ||text-reform.org^
+||textbook98.com^
 ||textfiles.com^
 ||textgiraffe.com^
 ||textgridlab.org^
@@ -35410,6 +35415,7 @@ yydstxt*.com/js/html
 ||tibetanbuddhistencyclopedia.com^
 ||tibia-wiki.com^
 ||tibiabr.com^
+||tibjkdhsma.icu^
 ||tibjwishrj.icu^
 ||ticati.com^
 ||tickadoo.com^
@@ -37998,6 +38004,7 @@ yydstxt*.com/js/html
 ||w4hd.com^
 ||w4nker.com^
 ||w4nw434j7n.com^
+||w4p6yyta9s.com^
 ||w505cb.cc^
 ||w505cb.com^
 ||w510e2.com^
