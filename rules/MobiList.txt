@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612090403
-! Last modified: 09 Dec 2026 04:03 UTC
+! Version: 202612100813
+! Last modified: 10 Dec 2026 08:13 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2127,6 +2127,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||0851zp.com^
 ||086123.xyz^
 ||086zxw.com^
+||08heb61d3.com^
 ||08i8.com^
 ||08pkgxft0u.com^
 ||08qe.cn^
@@ -3722,6 +3723,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||60cxjeiyq.com^
 ||60zikao.com^
 ||61.10.2.86/dev/xopen.php
+||610ci4yu5.com^
 ||615.cn^
 ||619876.com^
 ||61dw.com^
@@ -7856,7 +7858,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||bcebos.com/24x360x528.gif
 ||bcebos.com/59x360x528.gif
 ||bcebos.com/contentadsecend_
-||bcebos.com^
 ||bceparts.com^
 ||bchina-1.xsfaya.com^
 ||bclib.org^
@@ -38258,6 +38259,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ustatik.com^
 ||ustayemektarifleri.com^
 ||ustrk.com^
+||usv1go6q0.com^
 ||usw-log.com^
 ||uswest-waveanalytics.com^
 ||ut5hnwzebu.com^
@@ -40423,6 +40425,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||x4dp.com^
 ||x4hu95mh0t.com^
 ||x5m5x.com^
+||x5tvs1t32.com^
 ||x6d93mku0.com^
 ||x6kd8l204b.com^
 ||x70wk5e54.com^
@@ -40869,6 +40872,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xoqsxdpx.xyz^
 ||xovote.com^
 ||xoxitt.icu^
+||xp1k3ntqj.com^
 ||xp5151.com^
 ||xp600.com/js/
 ||xp85.com/common/js/allpage.js
