@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612100813
-! Last modified: 10 Dec 2026 08:13 UTC
+! Version: 202612110940
+! Last modified: 11 Dec 2026 09:40 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -4424,6 +4424,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||9dl3w12u5.com^
 ||9duw.com/js/sj
 ||9duw.com/pic/
+||9e09x6pgkh.com^
 ||9ep0z3su1e.com^
 ||9eys3zjja.com^
 ||9ez.me/embd.php?type=
@@ -9591,6 +9592,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||c7ea335d53.com^
 ||c81.ipanocloud.com^
 ||c8q27tqnaw.com^
+||c8usy2ixx.com^
 ||c8v1y6h3q9.com^
 ||c918sslye.com^
 ||c9pgryrmt4.com^
@@ -12750,6 +12752,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||delivery-pc.wasu.cn/d/js/
 ||delivery.wasu.cn^
 ||deliverymet.com^
+||dell.com^$domain=kmh001.com
 ||delmarfans.com^
 ||delovaya-spravka.com^
 ||delta-fan.com^
@@ -17446,6 +17449,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||gk1.zjbiz.net^
 ||gk99.com/static/js/a-d-sys.js
 ||gkhergik.com^
+||gkhvwn.com^
 ||gklsfigkom.com^
 ||gkryjuqq3.com^
 ||gktoday.in^
@@ -33194,6 +33198,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||semi.org^
 ||semicircle59.com^
 ||semiconductors-ic.com^
+||seminar87.com^
 ||seminuevos.com^
 ||semiugnl.org^
 ||semkhor.com^
@@ -34128,6 +34133,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||smartstore.com^
 ||smarttoolspdfreader.com^
 ||smashboards.com^
+||smashing64.com^
 ||smashinglogo.com^
 ||smcelectric.com^
 ||smcgov.org^
