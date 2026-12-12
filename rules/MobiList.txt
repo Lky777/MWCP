@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612110940
-! Last modified: 11 Dec 2026 09:40 UTC
+! Version: 202612121004
+! Last modified: 12 Dec 2026 10:04 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2894,6 +2894,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||2pbskwnni.com^
 ||2plyr.com^
 ||2pqma2nuv.com^
+||2q09zlupl7.com^
 ||2r1jqii2c.com^
 ||2r2zhs64a7.com^
 ||2rfc.net^
@@ -3844,6 +3845,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||6mdgv1kmj.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6n2443d64.com^
 ||6n528aywi9.com^
 ||6o04ylee62.com^
 ||6o2k80jf8w.com^
@@ -5765,6 +5767,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||akada.cn^
 ||akalhamdulillah.com^
 ||akcuqkr.com^
+||akh4js54f.com^
 ||akiads.net^
 ||akiyajapan.com^
 ||akkerman.com^
@@ -9543,6 +9546,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||c0d3x.org^
 ||c0leri9om.com^
 ||c0nmelm3y2.com^
+||c0udfslov.com^
 ||c0xz0b2dy.com^
 ||c1.4qx.net^
 ||c1.chajiaotong.com^
@@ -31860,6 +31864,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||restoremonarchy.com^
 ||restorexchange.org^
 ||restreserve.com^
+||restroom23.com^
 ||resultasdunyasi.com^
 ||results.net^
 ||resultsfastfind.com^
@@ -40855,6 +40860,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xnnews.com.cn/adgl/
 ||xnnews.com.cn/tpl/material/
 ||xnnn.org/site/all.js
+||xnnz4zl7q.com^
 ||xnrinp.icu^
 ||xnvho2940637fafa.com^
 ||xnxx-et.com^
@@ -41286,6 +41292,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ycikokryl.com^
 ||ycloud.com^
 ||ycnapi.com^
+||ycrzo5n1vj.com^
 ||yczl5qg8jr.com^
 ||yd126.com^
 ||yd166.com^
