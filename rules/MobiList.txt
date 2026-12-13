@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612121004
-! Last modified: 12 Dec 2026 10:04 UTC
+! Version: 202612130756
+! Last modified: 13 Dec 2026 07:56 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -4135,6 +4135,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||86uk.com/uploads/*0.gif
 ||86uk.com/uploads/*0x
 ||86uk.com^$subdocument
+||86w26080j6.com^
 ||8708055.xyz^
 ||876920.com^
 ||876dns.com^
@@ -13974,6 +13975,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||e4iwtfza99.com^
 ||e4qn0um0b.com^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e5n7.com^
 ||e68k5d1yw6.com^
 ||e6ui8pc.com^
@@ -21837,6 +21839,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||jpmm.com^
 ||jpsoft.com^
 ||jptifzvqhanvha.com^
+||jpui6adfde.com^
 ||jpylsp.com^
 ||jpzbjh.icu^
 ||jq5ls14m0.com^
@@ -31816,6 +31819,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||reposicons.org^
 ||reposify.net^
 ||reppublika.com^
+||represent27.com^
 ||reptileknowledge.com^
 ||repurposedmaterialsinc.com^
 ||requestatest.com^
@@ -39982,6 +39986,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||witco.net^
 ||withclarity.com^
 ||wittenstein-group.com^
+||wityd3uuym.com^
 ||wix-host.com^
 ||wix9ja.com^
 ||wixappcloud.com^
@@ -41052,6 +41057,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xxntube.com^
 ||xxoee2940637fafa.com^
 ||xxp4802or.com^
+||xxrcueex1.com^
 ||xxsmad7.com^
 ||xxss6677.com^
 ||xxsy.net^
