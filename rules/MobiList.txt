@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612130756
-! Last modified: 13 Dec 2026 07:56 UTC
+! Version: 202612140833
+! Last modified: 14 Dec 2026 08:33 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2104,6 +2104,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||06evyxnibl.com^
 ||06f2egypr.com^
 ||06hkgn0jl3.com^
+||06t61ogyqt.com^
 ||07073.com/api/getkflist?
 ||07073.com/pc/js/right-ad.
 ||071010.xyz^
@@ -3186,6 +3187,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||3x1ry6we9.com^
 ||3xeedcdci.com^
 ||3xeo00tqz.com^
+||3yj762zel0.com^
 ||3ylj411rdn.com^
 ||4-u-h-f.com^
 ||4008114112.com^
@@ -3197,6 +3199,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||405kk.com^
 ||406228688.xyz^
 ||4080kan.com/js/head
+||40c0tbqi5f.com^
 ||40nao7anx6.com^
 ||40tqw.com^
 ||40vhwswtr6.com^
@@ -10218,6 +10221,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||cfhi.org^
 ||cfj80918.com^
 ||cfminc.com^
+||cfq892pkj.com^
 ||cfssi03yg3.com^
 ||cfstack.com^
 ||cftiqxg3mp.com^
@@ -13913,6 +13917,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||dzdas.com^
 ||dzihsqn.icu^
 ||dzmhcc.com^
+||dzpk40da28.com^
 ||dzqxwy.com^
 ||dzuxta.cn^
 ||dzw0.com^
@@ -14334,6 +14339,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ehh91kb6ic.com^
 ||ehive.com^
 ||ehkworld.com^
+||ehkyqsuth.com^
 ||ehs-canada.com^
 ||ehsf5afviv.com^
 ||ehsy.com^
@@ -16567,6 +16573,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||fsymbols.com^
 ||ft-api.com^
 ||ft.com/a.html
+||ft114i56v.com^
 ||ftashark.com^
 ||ftawy.com^
 ||ftbwiki.org^
@@ -20246,6 +20253,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ihsn.org^
 ||ii1.chajiaotong.com^
 ||ii4mju7bta.com^
+||ii632z81q4.com^
 ||iia1.pikacn.com^
 ||iiadc.com^
 ||iiahutvaa.com^
@@ -28811,6 +28819,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
+||p7kgoxrho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
@@ -31620,6 +31629,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rebornbuddy.com^
 ||recargapay.com^
 ||reccamvids.com^
+||reception88.com^
 ||recherche-inverse.com^
 ||recifra.com^
 ||recipeland.com^
@@ -32133,6 +32143,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rnrjpr8gc.com^
 ||rns-distribution.com^
 ||rnvwzd0t9.com^
+||rnzmwexic.com^
 ||ro89.com^
 ||road-results.com^
 ||roadnow.net^
@@ -32326,6 +32337,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rrproducts.com^
 ||rrstar.com^
 ||rrsxes4oy.com^
+||rrunion.com^$third-party
 ||rrxzhpheqaprva.com^
 ||rryy99.com/statics/js/stat.js
 ||rrz877.com^
