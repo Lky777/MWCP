@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612151437
-! Last modified: 15 Dec 2026 14:37 UTC
+! Version: 202612160854
+! Last modified: 16 Dec 2026 08:54 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -3711,6 +3711,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||5ol.com^
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
+||5pb5kbx4i5.com^
 ||5pub.com^
 ||5pziu06m3k.com^
 ||5qnyx6k5w.com^
@@ -16922,6 +16923,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||fzhexiao.top^
 ||fziydh0npy.com^
 ||fzlol.com/images/$script
+||fznmt5c71b.com^
 ||fzpchome.com/txt/$script
 ||fzpwlw.com^
 ||fzu7rg.site^
@@ -22778,6 +22780,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||kgsr.com^
 ||kgwdec.cn^
 ||kh13.com^
+||kh60iqag4.com^
 ||kharkovforum.com^
 ||khasmobile.com^
 ||kheejcqnll.com^
@@ -23270,6 +23273,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||kvibber.com^
 ||kvno4qgv8n.com^
 ||kvov.com^
+||kvrpzamc.com^
 ||kvtoys.com^
 ||kvue.com^
 ||kvwssal.icu^
@@ -29230,6 +29234,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||p5jrngqnp.com^
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
+||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6iytzsxo.com^
 ||p6kw8oizo.com^
@@ -29725,6 +29730,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||percent-table.com^
 ||percentagecal.com^
 ||percentvalue.com^
+||perceptive47.com^
 ||perchoutdoors.com^
 ||peregrine-sub.net^
 ||perennialreference.com^
@@ -30148,6 +30154,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||pkwnpgsex.com^
 ||pkytxfiin.com^
 ||pl-hotels.com^
+||pl3quqopi.com^
 ||pl520.com^$third-party
 ||pl53l7tyw.com^
 ||pl7ncaj0b.com^
@@ -39069,6 +39076,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||uznavo.com^
 ||uzrgqa.cn^
 ||uzrtgekpw.com^
+||uzsp2p4ca8.com^
 ||uzt7ud70j1.com^
 ||v-cnc.com^
 ||v-flyer.com^
@@ -41842,6 +41850,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xungo.net.cn^
 ||xungo.org.cn^
 ||xunguo.net.cn^
+||xunlaot.com^
 ||xunlei.com/api/stat/rt/js?
 ||xunsu.cc/js/indexbottom.js
 ||xunwa.cn^
@@ -43255,6 +43264,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||zorpoapsnoodle.com^
 ||zorsika.com^
 ||zortam.com^
+||zotdqyanon.icu^
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
 ||zouliangbu.com^
 ||zoupingrc.cn^
