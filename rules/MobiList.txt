@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612170053
-! Last modified: 17 Dec 2026 00:53 UTC
+! Version: 202612172244
+! Last modified: 17 Dec 2026 22:44 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -4096,6 +4096,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||7mxn77h4vr.com^
 ||7na721c64.com^
 ||7nb71ub2xi.com^
+||7ndwfkyel.com^
 ||7nkznc.com^
 ||7nwt5qq78.com^
 ||7nyun.com^
@@ -7144,6 +7145,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||atoptechnology.com^
 ||atpanel.com^$image
 ||atpm.cn^
+||atpobfe1y.com^
 ||atrl.net^
 ||atrocity.xyz^
 ||atsignhandle.xyz^
@@ -11951,6 +11953,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||cqbgzx.cn^
 ||cqchengkao.com^
 ||cqdaily.cn^
+||cqdkxp5fh.com^
 ||cqg.com^
 ||cqg8zmtt3.com^
 ||cqggzy.com^
@@ -39080,6 +39083,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||uzrtgekpw.com^
 ||uzsp2p4ca8.com^
 ||uzt7ud70j1.com^
+||uzyywphj4.com^
 ||v-cnc.com^
 ||v-flyer.com^
 ||v-j-5-r.com^
@@ -39243,6 +39247,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||vbunpfvdn.com^
 ||vbw3q6jxn.com^
 ||vcaptions.com^
+||vcbqs4tmw.com^
 ||vcdutmq.cn^
 ||vcfed.org^
 ||vcg.com^
@@ -42322,7 +42327,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||yinfangke.com^
 ||ying284.com^
 ||yingda-tw.com^
-||yinghua8.*/bar/
 ||yinghuavideo.com/bar/
 ||yingkou.net.cn^
 ||yingliangads.com^
@@ -42775,6 +42779,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||z3d9.com^
 ||z3uf7yie2f.com^
 ||z3vkcnj9f.com^
+||z49u4h2o5.com^
 ||z4tkqzx5z0.com^
 ||z4tnhm97b.com^
 ||z5c4tnjw6p.com^
