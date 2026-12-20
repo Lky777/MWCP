@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612192201
-! Last modified: 19 Dec 2026 22:01 UTC
+! Version: 202612202217
+! Last modified: 20 Dec 2026 22:17 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2414,6 +2414,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||13dyw.com^
 ||13jg.com^
 ||13txt.net/js/ssgdd.
+||13ymospvsp.com^
 ||141-161.net^
 ||141h.com/data/attachment/noblock/cf/
 ||144152479.xyz^
@@ -3347,6 +3348,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
+||4hu.tv/json/i/*.json
 ||4hw.com.cn/js/common.js
 ||4hw.com.cn^
 ||4i2q0y9wv.com^
@@ -3676,6 +3678,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||5enhjla7z.com^
 ||5etv.com^$third-party
 ||5eyal1g5a9.com^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5fifprbz.xyz^
 ||5fth4fidc4.com^
@@ -4275,6 +4278,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||8fdmj67f5e.com^
 ||8feichai.com^
 ||8fjklyd4os.com^
+||8ftw3tdxgs.com^
 ||8g2a7mifv.com^
 ||8gptk28oag.com^
 ||8h6oiw0uo.com^
@@ -9126,6 +9130,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||bperky.com^
 ||bphzzzguoqrnxu.com^
 ||bpimg.com/4851/19f7543667f26682.jpg
+||bpk4w2ulox.com^
 ||bpmedialive.com^
 ||bpmlt.com^
 ||bporncity.com^
@@ -13881,6 +13886,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ds.ruanwengfa.com^
 ||ds1.kaijia.com^
 ||ds8k3y2d5n.com^
+||dsaki8cere.com^
 ||dsb340.com^
 ||dscmatter.com^
 ||dscn.net^
@@ -19875,6 +19881,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||hqvldtiayuvrho.com^
 ||hqvrvageaf.com^
 ||hqxal.com^
+||hr9ybtxgwv.com^
 ||hrbjxqy.com^
 ||hrbksd.com^
 ||hrbljx.com^
@@ -21323,6 +21330,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||isovendra.com^
 ||ispmeta.com^
 ||israelusa.org^
+||isrh8hj675.com^
 ||isso.com.cn/club/adv
 ||isso.com.cn^*/a-d/
 ||issuya.com^
@@ -21999,6 +22007,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||jmcvtrm.cn^
 ||jmdanjonproxy.xyz^
 ||jmenzies.com^
+||jmg2fg667l.com^
 ||jmgl.net^
 ||jmhfw.com/index.php?/ajax/get_adv/
 ||jmhrc.com^
@@ -27278,6 +27287,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||naughtydelight.com^
 ||naughtyniche.org^
 ||nauknauk.io^
+||nauseated06.com^
 ||naustro-collection.com^
 ||nautal.com^
 ||nauticexpo.com^
@@ -32924,6 +32934,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rt-english.com^
 ||rt36a6gqfk.com^
 ||rt5x78mhcq.com^
+||rt6zaunou7.com^
 ||rta4z4ncsl.com^
 ||rtarabic.com^
 ||rtb-2.xgroovy.com^
@@ -37590,6 +37601,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||toastmasterclub.org^
 ||tobacconistofgreenwich.com^
 ||tobacconistuniversity.org^
+||tobjobbnmi.icu^
 ||tobook.com^
 ||tobot.xyz^
 ||tocalivros.com^
