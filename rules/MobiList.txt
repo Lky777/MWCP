@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612220119
-! Last modified: 22 Dec 2026 01:19 UTC
+! Version: 202612222347
+! Last modified: 22 Dec 2026 23:47 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -4011,6 +4011,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||78dm.net/acg_201*_1680
 ||78dm.net/channel/test?
 ||78land.com/js/fumeiti.js
+||78lrsb2ldo.com^
 ||791291.com^
 ||79181531227.com^
 ||796495292.xyz^
@@ -13318,6 +13319,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||dodo8.com/template/*/images/g_js/
 ||dodopayments.com^
 ||dodosn.xyz^
+||dofmamonyj.icu^
 ||dofmwousyu.icu^
 ||dofollowlinks.org^
 ||dog2024free.com^
@@ -22092,6 +22094,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||k0401.com^
 ||k04y9ezfjw.com^
 ||k06kldksi3.com^
+||k086c240xe.com^
 ||k08tn5uk9.com^
 ||k0b9nwt6d.com^
 ||k0jw6qzyh.com^
@@ -23741,6 +23744,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||litecdn.org^
 ||litelaunchers.com^
 ||literasihukum.com^
+||literate35.com^
 ||litesourceinc.com^
 ||litessl.com^
 ||litko.net^
@@ -27849,6 +27853,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||o35jufwu6.com^
 ||o3vbiebfn3eb.net^
 ||o40d17vln.com^
+||o4sfphas9l.com^
 ||o4xn36mn.com^
 ||o522zsxbgf.com^
 ||o5de.cn^
@@ -29110,6 +29115,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||pdjxoscm7.com^
 ||pdscrb.com^
 ||pdtffl.icu^
+||pdzbn1oe3.com^
 ||pdzzjz.icu^
 ||pe-kakaotalk.com.cn^
 ||peace-collective.com^
@@ -35579,6 +35585,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||t2yaew3kt1.com^
 ||t34tlnjl.cn^
 ||t3coderelay.com^
+||t3ibsq49vk.com^
 ||t4s8t6p39.com^
 ||t57u6anx2.com^
 ||t5a64j1v4.com^
@@ -39297,6 +39304,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||w8n97pkzn6.com^
 ||w97nv5ibv4.com^
 ||w9cvyte89.com^
+||w9ogmsbey.com^
 ||w9p70nort.com^
 ||wa.kuwo.cn/lyrics/img/kwgg/
 ||wa01.com^
@@ -41101,6 +41109,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xvipxs.net^
 ||xvjib2940637fafa.com^
 ||xvndpbjwhhvnfu.com^
+||xvu7964gzo.com^
 ||xvxyi2940637fafa.com^
 ||xwafoccqlr.icu^
 ||xwafyzovqu.icu^
