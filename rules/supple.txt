@@ -184,6 +184,7 @@ _14c14p14v.js
 ||cdn.bootcdn.net^
 ||analytics.usnupjhh.v2008.coreserver.jp^
 ||statistic.csdn.net^
+||improving.duckduckgo.com^
 ||fsa-api.feebee.tw^
 ||e2elog.fetnet.net^
 ||ads.google.com^$third-party
@@ -252,17 +253,21 @@ ad.newaddiscover.com
 @@||sbzytpimg5.com^
 @@||tsbfask.com^
 @@||hls.dscxru.cn^
+@@||hls.ksfwni.cn^
+@@||hls.ohjzmm.cn^
 @@||yd-hls.utxxds.cn^
 @@||pic.xmbvxj.cn^
 @@||pic.xustgq.cn^
 ||2659457eecc77fa00comprelu.cc^
 ||500outenterprises.net^
+||acidicshoulder.pro^
 ||ah7907.com^
 ||ali711.xyz^
 ||ailaoyanglao.com^
 ||andallthemise.org^
 ||announcenutshell.com^
 ||api.guaziapp.com^
+||attentivedetail.com^
 ||attractivereception.com^
 ||avvobqwi.in^
 ||cdn88cloud.com^
@@ -280,6 +285,9 @@ ad.newaddiscover.com
 ||ferlytc.com^
 ||fkagiwda.in^
 ||floors.dev^
+||geniee.jp^
+||genieessp.com^
+||guoshipartners.com^
 ||hledpkhmc.com^
 ||huiokcdn.com^
 ||hurtful-historian.com^
@@ -289,9 +297,11 @@ ad.newaddiscover.com
 ||jlr3lljrk.com^
 ||juniorregister.com^
 ||juqbheahnq.in^
+||liquorssquab.com^
 ||loosebasis.com^
 ||luugy.com^
 ||mdynieu.com^
+||medialhot.shop^
 ||muddyclock.pro^
 ||nvqovpawriufc.com^
 ||o3vbiebfn3eb.net^
@@ -306,6 +316,7 @@ ad.newaddiscover.com
 ||silent-basis.pro^
 ||skacnds.com^
 ||tcyudzjp.com^
+||techsolutions.com.tw^
 ||tubuyian.com^
 ||usqadira.com^
 ||usrachel.com^
@@ -428,6 +439,8 @@ hanmanjd.org/jt.php?
 mhjia.com/js/foot.js?
 ||js.mewlxy.com/gg-config.js
 ||link.mzlinks.com/js/*.manhua
+|https://www.mopbook.com/captcha.html
+|https://www.mopbook.com/templates/js/common.js
 ||ravenscans.com/wp-content/themes/mangareader/assets/img/btn_close.gif
 ||ravenscans.com/wp-content/themes/mangareader/assets/img/readerarea.svg
 ||rouman5.com/api/jump/
@@ -593,6 +606,7 @@ sina.cn##.m-guss-caijing
 smzdm.com##.damo-footer-open-app
 sohu.com###CallAppContainer
 songzimanhua.com##.reader-floating-tools
+sspai.com###btn-call-app
 toutiao.com##.m-bottom-container
 txrjy.com###tryOpenApp
 yqhd8.com###jhb
