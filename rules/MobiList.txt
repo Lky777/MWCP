@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612262244
-! Last modified: 26 Dec 2026 22:44 UTC
+! Version: 202612271524
+! Last modified: 27 Dec 2026 15:24 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -481,14 +481,7 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /images/ak47/*$domain=hanzify.net|hanzify.org
 /images/content/1436/*$domain=chineseinla.com
 /images/friend/0/
-/images/masha*.gif
-/images/masha*.png
-/images/mobileads*.jpg
 /images/pic_loading.gif
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /images/ta1234.js
 /img/91/*_1280_
 /img/91/*_600.
@@ -564,7 +557,6 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /k120g270.
 /k300g250.
 /k960g90.
-/kakaxiaikakaxi.php
 /ksks_*_*_*.js?$script,third-party
 /kumi/file/js/float.js
 /lanye2015/images/kuan.jpg
@@ -1950,6 +1942,7 @@ kuaidi100.com##.index__download-box
 m.163.com##.backflow-floating
 m.163.com/touch/behavior.html?
 m.58moto.com##.motorfans-download-app
+m.bilibili.com##.fixed-openapp
 m.douban.com##.talion-nav-footer
 m.hetushu.com##.m1
 m.huxiu.com###js-special-open-app-btn
@@ -2601,6 +2594,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||1k1bd77k9.com^
 ||1k2uh20wr.com^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1ketang.com/runtime/js/play
 ||1keto.top^
 ||1km.net^
@@ -4559,7 +4553,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||9jk7puqza.com^
 ||9jsp.com/pay.png
 ||9k9k.com/jscode/js/
-||9k9k.com^
 ||9kos5nsw7.com^
 ||9kp.cc/js/bbk/
 ||9kqh3r24zv.com^
@@ -10996,7 +10989,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||cloudforestsystems.com^
 ||cloudfrant.net^
 ||cloudfront.net/yongli04/
-||cloudfront.net^
 ||cloudhdwallpapers.com^
 ||cloudhmn.com^
 ||cloudinfinit.com^
@@ -11745,7 +11737,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||cr173.com/show/
 ||cr173.com/skina/
 ||cr173.com/skinb/
-||cr173.com^
 ||cr2tracker.com^
 ||crabcraft.net^
 ||cradlewise.com^
@@ -18729,6 +18720,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||hepaidai.com^
 ||hepan.com^
 ||heptagon54.com^
+||heqghz3kw.com^
 ||heraldlab.com^
 ||heraldmailmedia.com^
 ||heraldwholesale.com^
@@ -18857,7 +18849,6 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||hhwgwk.cn^
 ||hhwl8888.cn^
 ||hi-run.com^
-||hi.cn^
 ||hi.xiunm.cn^
 ||hi.xiunm.com^
 ||hi1718.com^
@@ -18957,6 +18948,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||hisstank.com^
 ||histats.com^
 ||histogram33.com^
+||historical18.com^
 ||historicmapworks.com^
 ||historicnewengland.org^
 ||historicpittsburgh.org^
@@ -25999,6 +25991,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||msn5vg8em.com^
 ||msoms-anime.net^
 ||msrb.org^
+||msrg1wh3k.com^
 ||msspeech-forum.com^
 ||msstatic.com/huya/main/img/mc-recom_
 ||msstatic.com/huya/main3/widget/diyactlayer/diyactlayer_*.js
@@ -29781,6 +29774,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||pop-info.com^
 ||pop800.com^$third-party
 ||popads.net^
+||popailhncb.icu^
 ||popcash.net^
 ||popchill.com^
 ||popcorn-tracker.org^
@@ -31888,6 +31882,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rltwz2cmo.com^
 ||rlvyrr.icu^
 ||rm358.com^
+||rm6e90ktz.com^
 ||rmbbk.com^
 ||rmcdnnode.com^
 ||rmcloud.com^
@@ -33865,6 +33860,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||slit.cn/slimages/
 ||slkoric.com^
 ||sll.cn^
+||slm8e8bqh.com^
 ||sloppy67.com^
 ||sloppyblowjobclips.com^
 ||slotjudi88.org^
@@ -33919,6 +33915,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||smartmotorguide.com^
 ||smartos.org^
 ||smartplacement.io^
+||smartrecoedge.com^
 ||smartrezo.com^
 ||smartrvguide.com^
 ||smartstore.com^
@@ -37598,6 +37595,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||u62x055tr.com^
 ||u67qpnaexu.com^
 ||u69v85ecs.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
@@ -38146,6 +38144,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
 ||v12soft.com^
+||v15j7fju9.com^
 ||v1dz.com^
 ||v2006.com^
 ||v2api1.com^
@@ -40005,6 +40004,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||wpthumbs.com^
 ||wpxi.com^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqad.com^
 ||wqfgqwgwq.top^
 ||wqswl2940637fafa.com^
