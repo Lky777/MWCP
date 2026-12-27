@@ -28,12 +28,10 @@ v=2&adZones
 ://analytics.*.com/api/event
 /1x1.
 /*_api.php?action=get
-/apnews.com/qgy/
 /cdn-cgi/rum?
 /cdn-cgi/speculation
 /index.php/ajax/hits?mid=
 /index.php/user/ajax_ulog/?ac=
-/kakaxiaikakaxi.php
 /matomo.php?action_name=
 /popup/adblock/promo/banner/
 /static/upload/adsbanner/
@@ -315,6 +313,7 @@ ad.newaddiscover.com
 ||qqazxqu.com^
 ||silent-basis.pro^
 ||skacnds.com^
+||smartrecoedge.com^
 ||tcyudzjp.com^
 ||techsolutions.com.tw^
 ||tubuyian.com^
@@ -507,6 +506,7 @@ xfuliji.org/embed/search-result-ads
 |https://m.163.com/touch/api/paid-article/well-chosen-rec-list?
 m.163.com/touch/behavior.html?
 |https://gw.m.163.com/search/api/v2/wap/rolling-word?
+/apnews.com/qgy/
 |https://file.caixin.com/wapchannel/all/js/openInApp.js?
 ||blog.csdn.net/phoenix/web/v1/mini-app/
 ||csdn.net/recommend/
@@ -575,6 +575,7 @@ m.58moto.com##.motorfans-download-app
 a2zapk.co###modalpop
 a2zapk.io###modalpop
 a2zapk.dev###modalpop
+m.bilibili.com##.fixed-openapp
 coolapk.com##.fixed-button
 coolinet.net###videoPostContent>p
 m.douban.com##.talion-nav-footer
