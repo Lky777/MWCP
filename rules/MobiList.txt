@@ -1,8 +1,8 @@
 [Adblock Plus 3.13]
 ! Title: MobiList
 ! Description: Mobile Web Privacy Protection Rules.
-! Version: 202612300027
-! Last modified: 30 Dec 2026 00:27 UTC
+! Version: 202612310025
+! Last modified: 31 Dec 2026 00:25 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/Lky777/MWCP/
 ! ---------------------------------
@@ -2059,6 +2059,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||03in08p3r1.com^
 ||03mhpavj25.com^
 ||03mnj87wir.com^
+||03stxs0k92.com^
 ||04171.com^
 ||041gg.com^
 ||042.cn/adver/
@@ -2553,6 +2554,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||1hotu9uyll.com^
 ||1huisuo.com^
 ||1hustler.com^
+||1i6h3c0gnw.com^
 ||1iw9r46xh5.com^
 ||1j397opcuw.com^
 ||1jgg.com^
@@ -12586,6 +12588,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||directjobhub.com^
 ||directmatchfoot.com^
 ||directory-411.com^
+||directory88.com^
 ||directunlocks.com^
 ||directvadtech.com^
 ||directwind.com^
@@ -14342,6 +14345,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||ethplorer.io^
 ||ethyca.net^
 ||etiantenna.net^
+||etiquette33.com^
 ||etjkljs.beauty^
 ||etkisepeti.com^
 ||etlong.com^
@@ -18704,6 +18708,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||huifachina.com^
 ||huiji123.com^
 ||huijistatic.com^
+||huijiwiki.com/api/advertising/
 ||huilaiyun.cn^
 ||huilianyi.com^
 ||huiltcan.com^
@@ -24007,6 +24012,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||mg.32r.com^
 ||mg.glwxw.net^
 ||mg0pfou5o.com^
+||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mgid.com^
 ||mgky6yjwq.com^
@@ -25380,6 +25386,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||napps-3.com^
 ||nappyvalleynet.com^
 ||napstic.cn^
+||naqcghaj5w.com^
 ||nar17stuqf.com^
 ||naranjadev.com^
 ||naratravel.com^
@@ -27297,6 +27304,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||p5si0mu8u7.com^
 ||p5y45sk1v3.com^
 ||p66jed4iv.com^
+||p6cjje4bpy.com^
 ||p6iytzsxo.com^
 ||p6kw8oizo.com^
 ||p6p5ux6ki.com^
@@ -30500,6 +30508,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||rodgerslibrary.org^
 ||rofnjd.icu^
 ||rohitab.com^
+||roilesonuz.icu^
 ||roiplusad.com^
 ||roj7ah16d.com^
 ||rokomari.io^
@@ -36323,6 +36332,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||uxkjxzq7wh.com^
 ||uxnsiyuew.com^
 ||uxtlrah.com^
+||uy2453txem.com^
 ||uy635.com^
 ||uyeliksiz.com^
 ||uyfv.cn^
@@ -38310,6 +38320,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||x8s007rgs.com^
 ||x8wyxfxul.com^
 ||x94pjnejo.com^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||xa6u.com^
 ||xactsite.com^
@@ -38635,6 +38646,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xjyqbc.com^
 ||xkblzuz.com^
 ||xkcdb.com^
+||xkfrhal.com^
 ||xkiro.com^
 ||xkji.com^
 ||xkp30u4pxh.com^
@@ -38682,6 +38694,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||xmrc.com.cn/net/info/html/
 ||xmrchain.net^
 ||xmrpool.net^
+||xmsv803b0q.com^
 ||xmxtc.com^
 ||xn----htbbcpidx4acbmdk.com^
 ||xn----htbbcpidx4acbmdk.net^
@@ -38985,6 +38998,7 @@ zhihu.com/api/v4/questions/*/related-readings?
 ||y4g8fgj6ra.com^
 ||y55lspa2v6.com^
 ||y5coin.com^
+||y5ey2l5686.com^
 ||y66xvgo5i.chuimg.com^
 ||y6a7ap3io3.com^
 ||y6p7022ep4.com^
